@@ -6,16 +6,16 @@ This generates an animal every like... TWO MINUTES!?!?!?!? I can't wait that lon
 ---
 
 <!-- START_TIMER -->
-**Last updated:** 2026-12-03 17:18:22 UTC
-**Next update:** ~2026-12-03 17:20:22 UTC (every 2 min, I HOPE)
+**Last updated:** 2026-12-03 17:20:43 UTC
+**Next update:** ~2026-12-03 17:22:43 UTC (every 2 min, I HOPE)
 <!-- END_TIMER -->
 
 
 <!-- START_ANIMAL -->
 
 ## here is your random animal, please be kind to them..! im sure they're lovely!!
-### Dugong
-![Dugong](https://upload.wikimedia.org/wikipedia/commons/f/f3/Dugong.jpg)
+### Kangaroo Island dunnart
+![Kangaroo Island dunnart](https://upload.wikimedia.org/wikipedia/commons/5/52/SminthopsisAitkeni.webp)
 <!-- END_ANIMAL -->
 
 
