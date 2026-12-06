@@ -6,16 +6,16 @@ This generates an animal every like... TWO MINUTES!?!?!?!? I can't wait that lon
 ---
 
 <!-- START_TIMER -->
-**Last updated:** 2026-12-06 09:08:20 UTC
-**Next update:** ~2026-12-06 09:10:20 UTC (every 2 min, I HOPE)
+**Last updated:** 2026-12-06 09:10:39 UTC
+**Next update:** ~2026-12-06 09:12:39 UTC (every 2 min, I HOPE)
 <!-- END_TIMER -->
 
 
 <!-- START_ANIMAL -->
 
 ## here is your random animal, please be kind to them..! im sure they're lovely!!
-### Binturong
-![Binturong](https://commons.wikimedia.org/wiki/Special:FilePath/Binturong001.JPG)
+### Minskin Cat
+![Minskin Cat](https://upload.wikimedia.org/wikipedia/commons/7/73/Minskin_Kitten_Female_blue_tabby_color-pattern.jpg)
 <!-- END_ANIMAL -->
 
 
