@@ -6,16 +6,16 @@ This generates an animal every like... TWO MINUTES!?!?!?!? I can't wait that lon
 ---
 
 <!-- START_TIMER -->
-**Last updated:** 2026-12-20 00:56:25 UTC
-**Next update:** ~2026-12-20 00:58:25 UTC (every 2 min, I HOPE)
+**Last updated:** 2026-12-20 00:58:26 UTC
+**Next update:** ~2026-12-20 01:00:26 UTC (every 2 min, I HOPE)
 <!-- END_TIMER -->
 
 
 <!-- START_ANIMAL -->
 
 ## here is your random animal, please be kind to them..! im sure they're lovely!!
-### Binturong
-![Binturong](https://commons.wikimedia.org/wiki/Special:FilePath/Binturong001.JPG)
+### Naked Mole Rat
+![Naked Mole Rat](https://upload.wikimedia.org/wikipedia/commons/f/f6/Webs180130-rat.jpg)
 <!-- END_ANIMAL -->
 
 
