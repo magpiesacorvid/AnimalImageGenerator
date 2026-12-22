@@ -6,16 +6,16 @@ This generates an animal every like... TWO MINUTES!?!?!?!? I can't wait that lon
 ---
 
 <!-- START_TIMER -->
-**Last updated:** 2026-12-22 06:50:42 UTC
-**Next update:** ~2026-12-22 06:52:42 UTC (every 2 min, I HOPE)
+**Last updated:** 2026-12-22 06:52:26 UTC
+**Next update:** ~2026-12-22 06:54:26 UTC (every 2 min, I HOPE)
 <!-- END_TIMER -->
 
 
 <!-- START_ANIMAL -->
 
 ## here is your random animal, please be kind to them..! im sure they're lovely!!
-### Buru babirusa
-![Buru babirusa](https://upload.wikimedia.org/wikipedia/commons/b/b7/%D0%91%D0%B0%D0%B1%D0%B8%D1%80%D1%83%D1%81%D1%81%D0%B0_Babyrousa_babyrussa.jpg)
+### Binturong
+![Binturong](https://commons.wikimedia.org/wiki/Special:FilePath/Binturong001.JPG)
 <!-- END_ANIMAL -->
 
 
