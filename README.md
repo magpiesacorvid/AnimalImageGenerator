@@ -6,16 +6,16 @@ This generates an animal every like... TWO MINUTES!?!?!?!? I can't wait that lon
 ---
 
 <!-- START_TIMER -->
-**Last updated:** 2026-12-25 14:26:23 UTC
-**Next update:** ~2026-12-25 14:28:23 UTC (every 2 min, I HOPE)
+**Last updated:** 2026-12-25 14:28:22 UTC
+**Next update:** ~2026-12-25 14:30:22 UTC (every 2 min, I HOPE)
 <!-- END_TIMER -->
 
 
 <!-- START_ANIMAL -->
 
 ## here is your random animal, please be kind to them..! im sure they're lovely!!
-### Kirk's dik-dik
-![Kirk's dik-dik](Kirk's dik-dik)
+### Muenster yellow-toothed cavy
+![Muenster yellow-toothed cavy](https://upload.wikimedia.org/wikipedia/commons/4/45/Galea_monasteriensis.JPG)
 <!-- END_ANIMAL -->
 
 
