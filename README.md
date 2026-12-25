@@ -6,16 +6,16 @@ This generates an animal every like... TWO MINUTES!?!?!?!? I can't wait that lon
 ---
 
 <!-- START_TIMER -->
-**Last updated:** 2026-12-25 06:18:25 UTC
-**Next update:** ~2026-12-25 06:20:25 UTC (every 2 min, I HOPE)
+**Last updated:** 2026-12-25 06:20:41 UTC
+**Next update:** ~2026-12-25 06:22:41 UTC (every 2 min, I HOPE)
 <!-- END_TIMER -->
 
 
 <!-- START_ANIMAL -->
 
 ## here is your random animal, please be kind to them..! im sure they're lovely!!
-### Common wombat
-![Common wombat](https://commons.wikimedia.org/wiki/Special:FilePath/Common_wombat_4.jpg)
+### Birman Cat
+![Birman Cat](https://commons.wikimedia.org/wiki/Special:FilePath/Minerva-25.jpg)
 <!-- END_ANIMAL -->
 
 
